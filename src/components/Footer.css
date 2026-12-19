@@ -1,0 +1,25 @@
+.site-footer {
+  min-height: 105px;
+  margin-top: 50px;
+  padding: 25px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111111;
+  color: #ffffff;
+}
+
+.site-footer img {
+  width: 45px;
+  filter: invert(1);
+}
+
+.site-footer p {
+  font-size: 11px;
+}
+
+@media (max-width: 760px) {
+  .site-footer {
+    margin-top: 25px;
+  }
+}

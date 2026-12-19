@@ -1,0 +1,151 @@
+.shop-page {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 45px;
+  min-height: 70vh;
+  padding: 48px 5% 70px;
+}
+
+.category-sidebar {
+  padding-right: 25px;
+  border-right: 1px solid #eeeeee;
+}
+
+.category-sidebar h2 {
+  margin: 0 0 20px;
+  font-size: 17px;
+}
+
+.category-sidebar a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  color: #666666;
+  font-size: 13px;
+}
+
+.category-sidebar a:hover,
+.category-sidebar a.category-active {
+  color: #111111;
+  font-weight: 700;
+}
+
+.shop-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.shop-eyebrow {
+  margin-bottom: 10px;
+}
+
+.shop-heading h1 {
+  margin: 0 0 7px;
+  font-size: 34px;
+  letter-spacing: -1.5px;
+}
+
+.shop-count {
+  margin: 0;
+  color: #777777;
+  font-size: 13px;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #dddddd;
+  border-radius: 24px;
+  background: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  border-color: #111111;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 16px;
+}
+
+.shop-message {
+  padding: 60px 10px;
+  color: #777777;
+  font-size: 14px;
+  text-align: center;
+}
+
+.shop-message button {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 20px;
+  background: #111111;
+  color: #ffffff;
+}
+
+@media (max-width: 1050px) {
+  .shop-page {
+    grid-template-columns: 175px minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .shop-page {
+    display: block;
+    padding: 30px 5% 50px;
+  }
+
+  .category-sidebar {
+    margin-bottom: 25px;
+    padding: 0 0 12px;
+    border: 0;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .category-sidebar h2 {
+    margin-bottom: 8px;
+  }
+
+  .category-sidebar a {
+    display: inline-flex;
+    gap: 4px;
+    margin-right: 17px;
+    padding: 8px 0;
+  }
+
+  .category-sidebar a svg {
+    display: none;
+  }
+
+  .shop-heading h1 {
+    font-size: 28px;
+  }
+
+  .products-grid {
+    gap: 25px 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .shop-heading h1 {
+    font-size: 24px;
+  }
+
+  .back-button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
